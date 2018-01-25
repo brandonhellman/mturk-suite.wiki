@@ -23,10 +23,10 @@ These contain information about the HIT.
 * **`Action`** — Non-hidable.
     * **`Information button`** — Brings up the HIT Information modal which shows all of the HITs information along with shortcut buttons to block/include the hit/requester.
 * **`Time`** — Shows the most recent time the HIT has been found in a search in `HH:MMa/p`
-* **`Requester`** — Link opens the requester search page in a new tab. Hidable.
+* **`Requester`** — Shows the requester name of the HIT. Link opens the requester search page in a new tab. Hidable.
     * **`Requester Review Icon`** — Color based on the average requester review rating. Brings up the Requester Review modal.
     * **`HIT Tracker Requester Match Icon`** — Tries to match the requester id with of HIT in HIT Tracker. Check mark with a success colored (green) background if there is a match. Minus with a secondary colored (gray) background if there is no match.
-* **`Title`** —  Link opens a preview page for the HIT in a new window. Hidable.
+* **`Title`** —  Shows the title of the HIT. Link opens a preview page for the HIT in a new window. Hidable.
     * **`Export Icon`** — Brings up the Export HIT modal.
     * **`HIT Tracker Title Match Icon`** — Tries to match the title of any HIT in HIT Tracker. Check mark with a success colored (green) background if there is a match. Minus with a secondary colored (gray) background if there is no match.
 * **`Available`** — Labeled as *HITs*. Shows the amount of HITs available in the batch. Hidable.
