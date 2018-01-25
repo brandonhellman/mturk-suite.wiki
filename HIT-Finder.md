@@ -39,11 +39,8 @@ This is where all the HITs from the most recent search that made it past the fil
 ### Logged HITs
 This is where new HITs get logged when they are found. The HITs are ordered by their first found time (not their displayed most recent found time), newest HITs at the top, oldest HITs at the bottom. 
 
-## Included HITs
+### Included HITs
 This is where HITs that matched an item on the Include List will appear. You can clear this section by using the button located on the left side of the Included HITs header.
-
-# Find HITs
-Toggle HIT Finder on and off. If speed is set to 0, this will only search once.
 
 # Block List
 Is used to block HITs at a more specific level than what the filters can obtain. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Block List modal. 
