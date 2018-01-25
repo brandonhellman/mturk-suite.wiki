@@ -21,21 +21,21 @@ Toggle HIT Finder on and off. If speed is set to 0, this will only search once.
 # Block List
 Is used to block HITs at a more specific level than what the filters can obtain. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Block List modal. 
 
-## Actions
+### Actions
 * **`Items`** — Brings up the Edit Block List modal for that particular item
 * **`Delete All`** — Will delete every entry in your Block List. You will receive a confirmation prompt first to prevent accidental deletions.
 * **`Import`** — Will ask to load a file to import your saved Block List. `.json`, `.txt`, or any other textish file type is supported.
 * **`Export`** — Will save a file to your computer that contains your Block List. This file is saved as `mts-backup-YYYYMMDD-block-list.json`
 * **`Add`** will bring up a blank Add To Block List modal.
 
-## Add/Edit Block List Item
+### Add/Edit Block List Item
 Is used to add or edit items for the Block List.
 
 * **`Name`** is used to label the item in the Block List modal.
 * **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
 * **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
 
-## Include List
+### Include List
 Is used to alert you of HITs that you want to watch for. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Include List modal. 
 
 ### Actions
@@ -56,7 +56,7 @@ Is used to add or edit items for the Include List.
 * **`Notification`** will trigger a desktop notification which you can preview or accept the HIT from. 
 * **`Pushbullet`** will trigger a Pushbullet notification if enabled in the Settings and a token is provided.
 
-## Settings
+# Settings
 Control how you want HIT Finder to search, alert and look.
 
 ### Speed
