@@ -59,7 +59,7 @@ Is used to add or edit items for the Block List.
 * **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
 * **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
 
-### Include List
+# Include List
 Is used to alert you of HITs that you want to watch for. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Include List modal. 
 
 ### Actions
