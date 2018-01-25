@@ -20,23 +20,24 @@ There are three sections where HITs will be displayed. They are the Recent HITs,
 
 ### Columns
 These contain information about the HIT.
-* **`Action`** — Non-hidable.
+* **`Action`** — Contains various helpful action buttons.
     * **`Information button`** — Brings up the HIT Information modal which shows all of the HITs information along with shortcut buttons to block/include the hit/requester.
-* **`Time`** — Shows the most recent time the HIT has been found in a search in `HH:MMa/p`
-* **`Requester`** — Shows the requester name of the HIT. Link opens the requester search page in a new tab. Hidable.
+* **`Time`** — Shows the most recent time the HIT has been found in a search in `HH:MMa/p`.
+* **`Requester`** — Shows the requester name of the HIT. Link opens the requester search page in a new tab.
     * **`Requester Review Icon`** — Color based on the average requester review rating. Brings up the Requester Review modal.
     * **`HIT Tracker Requester Match Icon`** — Tries to match the requester id with of HIT in HIT Tracker. Check mark with a success colored (green) background if there is a match. Minus with a secondary colored (gray) background if there is no match.
-* **`Title`** —  Shows the title of the HIT. Link opens a preview page for the HIT in a new window. Hidable.
+* **`Title`** —  Shows the title of the HIT. Link opens a preview page for the HIT in a new window.
     * **`Export Icon`** — Brings up the Export HIT modal.
     * **`HIT Tracker Title Match Icon`** — Tries to match the title of any HIT in HIT Tracker. Check mark with a success colored (green) background if there is a match. Minus with a secondary colored (gray) background if there is no match.
-* **`Available`** — Labeled as *HITs*. Shows the amount of HITs available in the batch. Hidable.
-* **`Reward`** — Labeled as *Accept*. Shows how much each HIT pays. Link opens an accept page for the HIT in a new window. Hidable.
-* **`Masters`** — Labeled as *M*. Y if the HIT requires the Masters Qualification, N if the HIT does not. Hideable.
+* **`Available`** — Labeled as *HITs*. Shows the amount of HITs available in the batch.
+* **`Reward`** — Labeled as *Accept*. Shows how much each HIT pays. Link opens an accept page for the HIT in a new window.
+* **`Masters`** — Labeled as *M*. Y if the HIT requires the Masters Qualification, N if the HIT does not.
 
 ### Recent HITs
-This is where the HITs from the most recent search that made it past the filters and Block List will appear. You can minimize this section by using the button located on the left side of the Recent HITs header.
+This is where all the HITs from the most recent search that made it past the filters and Block List will appear. You can minimize this section by using the button located on the left side of the Recent HITs header.
 
 ### Logged HITs
+This is where new HITs get logged when they are found. The HITs are ordered by their first found time (not their displayed most recent found time), newest HITs at the top, oldest HITs at the bottom. 
 
 ## Included HITs
 This is where HITs that matched an item on the Include List will appear. You can clear this section by using the button located on the left side of the Included HITs header.
