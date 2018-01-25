@@ -1,5 +1,6 @@
 # Contents
 1. [Sections](#sections)
+    * [Columns](#columns)
     * [Recent HITs](#recent-hits)
     * [Logged HITs](#logged-hits)
     * [Included HITs](#include-hits)
@@ -21,7 +22,7 @@ There are three sections where HITs will be displayed. They are the Recent HITs,
 ### Columns
 These contain information about the HIT.
 * **`Action`** — Contains various helpful action buttons.
-    * **`Information button`** — Brings up the HIT Information modal which shows all of the HITs information along with shortcut buttons to block/include the hit/requester.
+    * **`Information Icon`** — Brings up the HIT Information modal which shows all of the HITs information along with shortcut buttons to block or include the hit or requester.
 * **`Time`** — Shows the most recent time the HIT has been found in a search in `HH:MMa/p`.
 * **`Requester`** — Shows the requester name of the HIT. Link opens the requester search page in a new tab.
     * **`Requester Review Icon`** — Color based on the average requester review rating. Brings up the Requester Review modal.
@@ -37,7 +38,7 @@ These contain information about the HIT.
 This is where all the HITs from the most recent search that made it past the filters and Block List will appear. You can minimize this section by using the button located on the left side of the Recent HITs header.
 
 ### Logged HITs
-This is where new HITs get logged when they are found. The HITs are ordered by their first found time (not their displayed most recent found time), newest HITs at the top, oldest HITs at the bottom. 
+This is where new HITs get logged when they are found. The HITs are ordered by their first found time (not their displayed most recent found time), newest HITs at the top, oldest HITs at the bottom. You can minimize this section by using the button located on the left side of the Recent HITs header.
 
 ### Included HITs
 This is where HITs that matched an item on the Include List will appear. You can clear this section by using the button located on the left side of the Included HITs header.
@@ -73,8 +74,8 @@ Is used to alert you of HITs that you want to watch for. Items are displayed in 
 Is used to add or edit items for the Include List.
 
 * **`Name`** is used to label the item in the Include List modal.
-* **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
-* **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
+* **`Match`** is used to check against a HIT's `requester id`, `requester name`, `hit title` and `hit set id`. 
+* **`Strict Matching`** (recommended) forces the match to be 100% the same. If not checked, then `survey` will match `Fun Survey`.
 * **`Sound`** will trigger the sound set in Settings.
 * **`Alarm`** will trigger the alarm if the alarm is active.
 * **`Notification`** will trigger a desktop notification which you can preview or accept the HIT from. 
