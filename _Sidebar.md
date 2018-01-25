@@ -1,0 +1,17 @@
+* [Block List](#block-list)
+    * [Actions](#actions)
+        * y
+        * y
+    * [Add/Edit Block List Item](#addedit-block-list-item)
+* [Include List](#include-list)
+    * [Actions](#actions-1)
+    * [Add/Edit Block List Item](#addedit-include-list-item)
+* [Settings](#settings)
+    * [Speed](#speed)
+    * [Filter](#filter)
+    * [Alerts](#alerts)
+    * [Delay](#delay)
+* [HITs](#hits)
+    * [Recent HITs](#recent-hits)
+    * [Logged HITs](#logged-hits)
+    * [Included HITs](#include-hits)
