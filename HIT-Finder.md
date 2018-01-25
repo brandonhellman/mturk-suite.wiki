@@ -1,28 +1,101 @@
 ## Contents
-1. [Settings](#settings)
+1. [Block List](#block-list)
+    * [Actions](#actions)
+    * [Add/Edit Block List Item](#addedit-block-list-item)
+2. [Include List](#include-list)
+    * [Actions](#actions-1)
+    * [Add/Edit Block List Item](#addedit-include-list-item)
+3. [Settings](#settings)
+    * [Speed](#speed)
+    * [Filter](#filter)
+    * [Alerts](#alerts)
+    * [Delay](#delay)
+4. [HITs](#hits)
+    * [Recent HITs](#recent-hits)
+    * [Logged HITs](#logged-hits)
+    * [Included HITs](#include-hits)
+
+# Find HITs
+Toggle HIT Finder on and off. If speed is set to 0, this will only search once.
+
+# Block List
+Is used to block HITs at a more specific level than what the filters can obtain. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Block List modal. 
+
+## Actions
+* **`Items`** — Brings up the Edit Block List modal for that particular item
+* **`Delete All`** — Will delete every entry in your Block List. You will receive a confirmation prompt first to prevent accidental deletions.
+* **`Import`** — Will ask to load a file to import your saved Block List. `.json`, `.txt`, or any other textish file type is supported.
+* **`Export`** — Will save a file to your computer that contains your Block List. This file is saved as `mts-backup-YYYYMMDD-block-list.json`
+* **`Add`** will bring up a blank Add To Block List modal.
+
+## Add/Edit Block List Item
+Is used to add or edit items for the Block List.
+
+* **`Name`** is used to label the item in the Block List modal.
+* **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
+* **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
+
+## Include List
+Is used to alert you of HITs that you want to watch for. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Include List modal. 
+
+### Actions
+* **`Items`** — Brings up the Edit Include List modal for that particular item
+* **`Delete All`** — Will delete every entry in your Include List. You will receive a confirmation prompt first to prevent accidental deletions.
+* **`Import`** — Will ask to load a file to import your saved Include List. `.json`, `.txt`, or any other textish file type is supported.
+* **`Export`** — Will save a file to your computer that contains your Include List. This file is saved as `mts-backup-YYYYMMDD-include-list.json`
+* **`Add`** will bring up a blank Add To Include List modal.
+
+### Add/Edit Include List Item
+Is used to add or edit items for the Include List.
+
+* **`Name`** is used to label the item in the Include List modal.
+* **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
+* **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
+* **`Sound`** will trigger the sound set in Settings.
+* **`Alarm`** will trigger the alarm if the alarm is active.
+* **`Notification`** will trigger a desktop notification which you can preview or accept the HIT from. 
+* **`Pushbullet`** will trigger a Pushbullet notification if enabled in the Settings and a token is provided.
 
 ## Settings
+Control how you want HIT Finder to search, alert and look.
+
+### Speed
+* `Speed` — How quickly you want to search MTurk in **milliseconds**. Set to 0 to only search once.
 
 ### Filter
 The following settings are used to control which HITs are requested from MTurk and subsequently filtered out:
-* `Search Terms` — Search using keywords (minimum 2 characters)
-* `Sort By` — Choose what HITs you want to be searched
-* `Page Size` — How many HITs per search you want (1 - 100)
-* `Minimum HITs Available` — Sets the minimum HITs available before HITs get filtered (1 - 100)
-* `Minimum Reward` — Sets the minimum amount of pay per HIT to be returned
-* `Minimum Requester Rating` — Sets the minimum averaged requester rating before HITs get filtered (0.0 - 5.0)
+* `Search Terms` — Search using keywords (minimum 2 characters).
+* `Sort By` — Choose what HITs you want to be searched.
+* `Page Size` — How many HITs per search you want (1 - 100).
+* `Minimum HITs Available` — Sets the minimum HITs available before HITs get filtered (1 - 100).
+* `Minimum Reward` — Sets the minimum amount of pay per HIT to be returned.
+* `Minimum Requester Rating` — Sets the minimum averaged requester rating before HITs get filtered (0.0 - 5.0).
+* `HITs that` — Restrict searches to only HITs that you are qualified to work on and/or have the Masters qualification.
 
 ### Alerts
 The following settings control how you are alerted to HITs and Include List matches:
-* `New HIT Sound` — The sound to play when a new HIT gets added to the Logged HITs section
-* `Include Match Delay` — How long in **minutes** between Include List match triggers for each HIT
-* `Include Match Sound` — The sound to play when a HIT matches your Include List
-* `Pushbullet State` — Turn Pushbullet notifications on/off
-* `Pushbullet Token` — Your Pushbullet access token required to send Pushbullet notifications
+* `New HIT Sound` — The sound to play when a new HIT gets added to the Logged HITs section.
+* `Include Match Delay` — How long in **minutes** between Include List match triggers for each HIT.
+* `Include Match Sound` — The sound to play when a HIT matches your Include List.
+* `Pushbullet State` — Turn Pushbullet notifications on/off.
+* `Pushbullet Token` — Your Pushbullet access token required to send Pushbullet notifications.
+* `Alarm` — Clicking this will turn the alarm on, dismissing the Alarm is active warning turns the alarm off.
 
 ### Display
 The following settings control some of the miscellaneous aspect of HIT Finder's display:
-* `Colored Rows` — Colors the entire HIT row based on its averaged requester review rating
-* `Recent HITs Columns` — Choose the columns you want displayed in the Recent HITs section
-* `Logged HITs Columns` — Choose the columns you want displayed in the Logged HITs section
-* `Included HITs Columns` — Choose the columns you want displayed in the Included HITs section
+* `Colored Rows` — Colors the entire HIT row based on its averaged requester review rating.
+* `Recent HITs Columns` — Choose the columns you want displayed in the Recent HITs section.
+* `Logged HITs Columns` — Choose the columns you want displayed in the Logged HITs section.
+* `Included HITs Columns` — Choose the columns you want displayed in the Included HITs section.
+
+# HITs
+Where the HITs that have been found are displayed
+## Columns
+
+## Recent HITs
+This is where the HITs from the most recent search that made it past the filters and Block List will appear. You can minimize this section by using the button located on the left side of the Recent HITs header.
+
+## Logged HITs
+
+## Included HITs
+This is where HITs that matched an item on the Include List will appear. You can clear this section by using the button located on the left side of the Included HITs header.
