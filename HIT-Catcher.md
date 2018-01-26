@@ -1,1 +1,1 @@
-Is a tool used to catch HITs more effectively.
+HIT Catcher is a tool used to catch HITs more effectively.
