@@ -1,6 +1,6 @@
 # Contents
 1. [Auto Accept Checker](#auto-accept-checker)
-2.[Block List On MTurk](#block-list-on-mturk)
+2. [Block List On MTurk](#block-list-on-mturk)
 3. [Confirm Return HIT](#confirm-return-hit)
 4. [HIT Exporter](#hit-exporter)
 5. [HIT Details Enhancer](#hit-details-enhancer)
