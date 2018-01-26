@@ -1,23 +1,23 @@
 # Contents
-1. [Sections](#sections)
+* [Sections](#sections)
     * [Columns](#columns)
     * [Recent HITs](#recent-hits)
     * [Logged HITs](#logged-hits)
     * [Included HITs](#include-hits)
-2. [Settings](#settings)
+* [Settings](#settings)
     * [Speed](#speed)
     * [Filter](#filter)
     * [Alerts](#alerts)
     * [Delay](#delay)
-3. [Block List](#block-list)
+* [Block List](#block-list)
     * [Actions](#actions)
     * [Add/Edit Block List Item](#addedit-block-list-item)
-4. [Include List](#include-list)
+* [Include List](#include-list)
     * [Actions](#actions-1)
     * [Add/Edit Block List Item](#addedit-include-list-item)
 
 # Sections
-There are three sections where HITs will be displayed. They are the Recent HITs, Logged HITs and Included HITs sections.
+Each HIT can have up to 7 columns and be displayed in three different sections depending on your settings. The seven are the Recent HITs, Logged HITs and Included HITs sections.
 
 ### Columns
 These contain information about the HIT.
