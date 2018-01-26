@@ -6,7 +6,7 @@
 5. [HIT Details Enhancer](#hit-details-enhancer)
 6. [Pagination Last Page](#pagination-last-page)
 7. [Queue Info Enhancer](#queue-info-enhancer)
-8 [Rate Limit Reloader](#rate-limit-reloader)
+8. [Rate Limit Reloader](#rate-limit-reloader)
 9. [Remember Filter](#remember-filter)
 10. [Requester Reviews](#requester-reviews)
 11. [Workspace Expander](#workspace-expander)
