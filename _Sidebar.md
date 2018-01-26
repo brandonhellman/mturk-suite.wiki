@@ -17,5 +17,10 @@
     - [Remember Filter](https://github.com/Kadauchi/mturk-suite/wiki/Scripts#remember-filter)
     - [Requester Reviews](https://github.com/Kadauchi/mturk-suite/wiki/Scripts#requester-reviews)
     - [Workspace Expander](https://github.com/Kadauchi/mturk-suite/wiki/Scripts#workspace-expander)
+- [Omnibar & Context Menus](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus)
+    - [Searching MTurk](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#searching-mturk)
+    - [Paste MTurk Worker ID](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#paste-mturk-worker-id)
+    - [Contact Requester](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#contact-requester)
+    - [Send to HIT Catcher](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#send-to-hit-catcher)
 
     
