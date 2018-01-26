@@ -1,4 +1,3 @@
-# Contents
 1. [Auto Accept Checker](#auto-accept-checker)
 2. [Block List On MTurk](#block-list-on-mturk)
 3. [Confirm Return HIT](#confirm-return-hit)
