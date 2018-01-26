@@ -1,14 +1,19 @@
+The scripts below are all bundled with MTurk Suite. These help smooth and fix the user experience on the Worker platform along with adding some additional helpful features.
+
+---
+
 1. [Auto Accept Checker](#auto-accept-checker)
 2. [Block List On MTurk](#block-list-on-mturk)
 3. [Confirm Return HIT](#confirm-return-hit)
 4. [HIT Exporter](#hit-exporter)
-5. [HIT Details Enhancer](#hit-details-enhancer)
-6. [Pagination Last Page](#pagination-last-page)
-7. [Queue Info Enhancer](#queue-info-enhancer)
-8. [Rate Limit Reloader](#rate-limit-reloader)
-9. [Remember Filter](#remember-filter)
-10. [Requester Reviews](#requester-reviews)
-11. [Workspace Expander](#workspace-expander)
+5. [HIT Tracker](#hit-tracker)
+6. [HIT Details Enhancer](#hit-details-enhancer)
+7. [Pagination Last Page](#pagination-last-page)
+8. [Queue Info Enhancer](#queue-info-enhancer)
+9. [Rate Limit Reloader](#rate-limit-reloader)
+10. [Remember Filter](#remember-filter)
+11. [Requester Reviews](#requester-reviews)
+12. [Workspace Expander](#workspace-expander)
 
 # Auto Accept Checker
 Keeps the auto accept next hit checkbox always checked.
