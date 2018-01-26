@@ -1,3 +1,7 @@
+HIT Finder is a tool used to find HITs more efficiently on the MTurk marketplace. This helps enable workers to increase their earnings by knowing when something new or even work from favorite requester is posted. 
+
+---
+
 - [Sections](#sections)
     - [Columns](#columns)
     - [Recent HITs](#recent-hits)
