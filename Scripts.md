@@ -1,15 +1,15 @@
 # Contents
-- [Auto Accept Checker](#auto-accept-checker)
-- [Block List On MTurk](#block-list-on-mturk)
-- [Confirm Return HIT](#confirm-return-hit)
-- [HIT Exporter](#hit-exporter)
-- [HIT Details Enhancer](#hit-details-enhancer)
-- [Pagination Last Page](#pagination-last-page)
-- [Queue Info Enhancer](#queue-info-enhancer)
-- [Rate Limit Reloader](#rate-limit-reloader)
-- [Remember Filter](#remember-filter)
-- [Requester Reviews](#requester-reviews)
-- [Workspace Expander](#workspace-expander)
+1. [Auto Accept Checker](#auto-accept-checker)
+2.[Block List On MTurk](#block-list-on-mturk)
+3. [Confirm Return HIT](#confirm-return-hit)
+4. [HIT Exporter](#hit-exporter)
+5. [HIT Details Enhancer](#hit-details-enhancer)
+6. [Pagination Last Page](#pagination-last-page)
+7. [Queue Info Enhancer](#queue-info-enhancer)
+8 [Rate Limit Reloader](#rate-limit-reloader)
+9. [Remember Filter](#remember-filter)
+10. [Requester Reviews](#requester-reviews)
+11. [Workspace Expander](#workspace-expander)
 
 # Auto Accept Checker
 Keeps the auto accept next hit checkbox always checked.
