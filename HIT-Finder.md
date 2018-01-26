@@ -16,9 +16,6 @@
     - [Add/Edit Block List Item](#addedit-include-list-item)
 
 ---
----
----
-
 
 # Sections
 Each HIT can have up to 7 columns and be displayed in three different sections depending on your settings.
