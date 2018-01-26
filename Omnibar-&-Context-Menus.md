@@ -1,8 +1,8 @@
 # Contents
-- [Searching MTurk](#searching-mturk)
-- [Paste MTurk Worker ID](#paste-mturk-worker-id)
-- [Contact Requester](#contact-requester)
-- [Send to HIT Catcher](#send-to-hit-catcher)
+1. [Searching MTurk](#searching-mturk)
+2. [Paste MTurk Worker ID](#paste-mturk-worker-id)
+3. [Contact Requester](#contact-requester)
+4. [Send to HIT Catcher](#send-to-hit-catcher)
 
 # Searching MTurk
 Lets you search MTurk for HITs from the omnibar.
