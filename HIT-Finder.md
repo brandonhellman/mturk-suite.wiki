@@ -1,4 +1,3 @@
-# Contents
 - [Sections](#sections)
     - [Columns](#columns)
     - [Recent HITs](#recent-hits)
@@ -15,6 +14,8 @@
 - [Include List](#include-list)
     - [Actions](#actions-1)
     - [Add/Edit Block List Item](#addedit-include-list-item)
+
+---
 
 # Sections
 Each HIT can have up to 7 columns and be displayed in three different sections depending on your settings.
@@ -43,6 +44,8 @@ This is where new HITs get logged when they are found. The HITs are ordered by t
 ### Included HITs
 This is where HITs that matched an item on the Include List will appear. You can clear this section by using the button located on the left side of the Included HITs header.
 
+---
+
 # Block List
 Is used to block HITs at a more specific level than what the filters can obtain. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Block List modal. 
 
@@ -59,6 +62,8 @@ Is used to add or edit items for the Block List.
 - **`Name`** is used to label the item in the Block List modal.
 - **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
 - **`Strict Matching`** (recommended) forces the match to be 100% the same. If not checked, then `survey` will match `Fun Survey`.
+
+---
 
 # Include List
 Is used to alert you of HITs that you want to watch for. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Include List modal. 
@@ -80,6 +85,8 @@ Is used to add or edit items for the Include List.
 - **`Alarm`** will trigger the alarm if the alarm is active.
 - **`Notification`** will trigger a desktop notification which you can preview or accept the HIT from. 
 - **`Pushbullet`** will trigger a Pushbullet notification if enabled in the Settings and a token is provided.
+
+---
 
 # Settings
 Control how you want HIT Finder to search, alert and look.
