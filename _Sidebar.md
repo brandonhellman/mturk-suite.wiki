@@ -4,6 +4,8 @@
     - [Settings](https://github.com/Kadauchi/mturk-suite/wiki/HIT-Finder#settings)
     - [Block List](https://github.com/Kadauchi/mturk-suite/wiki/HIT-Finder#block-list)
     - [Include List](https://github.com/Kadauchi/mturk-suite/wiki/HIT-Finder#include-list)
+- [HIT Catcher](https://github.com/Kadauchi/mturk-suite/wiki/HIT-Catcher)
+- [HIT Tracker](https://github.com/Kadauchi/mturk-suite/wiki/HIT-Tracker)
 - [Scripts](https://github.com/Kadauchi/mturk-suite/wiki/Scripts)
     - [Auto Accept Checker](https://github.com/Kadauchi/mturk-suite/wiki/Scripts#auto-accept-checker)
     - [Block List On MTurk](https://github.com/Kadauchi/mturk-suite/wiki/Scripts#block-list-on-mturk)
