@@ -1,3 +1,7 @@
+The Omnibar and Context Menu features help streamline the users workflow giving them quick access to useful functions.
+
+---
+
 1. [Searching MTurk](#searching-mturk)
 2. [Paste MTurk Worker ID](#paste-mturk-worker-id)
 3. [Contact Requester](#contact-requester)
