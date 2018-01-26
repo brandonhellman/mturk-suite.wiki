@@ -1,4 +1,3 @@
-# Contents
 1. [Searching MTurk](#searching-mturk)
 2. [Paste MTurk Worker ID](#paste-mturk-worker-id)
 3. [Contact Requester](#contact-requester)
