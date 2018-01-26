@@ -1,0 +1,31 @@
+# Contents
+- [Searching MTurk](#searching-mturk)
+- [Paste MTurk Worker ID](#paste-mturk-worker-id)
+- [Contact Requester](#contact-requester)
+- [Send to HIT Catcher](#send-to-hit-catcher)
+
+# Searching MTurk
+Lets you search MTurk for HITs from the omnibar.
+ 
+![Omnibar](https://i.gyazo.com/c1143dc3ea73bf00e12fb862a6a223a1.gif)
+
+---
+
+# Paste MTurk Worker ID
+Right clicking inside any input field gives the option to paste your Worker ID.
+
+![Paste MTurk Worker ID](https://i.gyazo.com/8a55584965ad149a9a6ab57853b44535.png)
+
+---
+
+# Contact Requester
+Right clicking a requester link gives the option to contact the requester
+
+![Contact Requester](https://i.gyazo.com/3d5ba989f4806aef95d365757a607452.png)
+
+---
+
+# Send to HIT Catcher
+Right clicking a preview or accept link gives the option to send that HIT to HIT Catcher
+
+![Send to HIT Catcher](https://i.gyazo.com/c4466b78292de69f2fad87b91965c2fb.png)
