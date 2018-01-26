@@ -58,7 +58,7 @@ Is used to add or edit items for the Block List.
 
 * **`Name`** is used to label the item in the Block List modal.
 * **`Match`** is used to check against the `requester id`, `requester name`, `hit title` and `hit set id`. 
-* **`Strict Matching`** (recommended) requires the match to be identical, else the match only needs to contain it
+* **`Strict Matching`** (recommended) forces the match to be 100% the same. If not checked, then `survey` will match `Fun Survey`.
 
 # Include List
 Is used to alert you of HITs that you want to watch for. Items are displayed in alphanumeric order `0-9` then `aA-zZ` inside of the Include List modal. 
