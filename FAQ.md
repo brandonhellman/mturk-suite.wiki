@@ -1,8 +1,4 @@
-Maybe your question has been answered
-
----
-
-1. 
+1. [Can anyone tell me why my MTS browser button has a little green box under it? It looks like a refresh button?](https://github.com/Kadauchi/mturk-suite/wiki/FAQ#q-can-anyone-tell-me-why-my-mts-browser-button-has-a-little-green-box-under-it-it-looks-like-a-refresh-button)
 
 ---
 
