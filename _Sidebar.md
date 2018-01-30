@@ -24,5 +24,5 @@
     - [Paste MTurk Worker ID](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#paste-mturk-worker-id)
     - [Contact Requester](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#contact-requester)
     - [Send to HIT Catcher](https://github.com/Kadauchi/mturk-suite/wiki/Omnibar-&-Context-Menus#send-to-hit-catcher)
-
+- [FAQ](https://github.com/Kadauchi/mturk-suite/wiki/FAQ/)
     
